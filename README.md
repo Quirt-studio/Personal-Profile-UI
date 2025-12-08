@@ -17,11 +17,11 @@
 
 ## 📸 预览 (Preview)
 
-*(此处可以放置项目截图，建议将截图放入 public 目录或图床)*
+*(请将您的项目预览图命名为 preview-1.jpg, preview-2.jpg 等并放入 public/images 目录)*
 
-| Hero Section | Services Section |
+| Services Preview 1 | Services Preview 2 |
 |:---:|:---:|
-| ![Hero](https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=400&auto=format&fit=crop) | ![Services](https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=400&auto=format&fit=crop) |
+| ![Services 1](/images/preview-1.jpg) | ![Services 2](/images/preview-2.jpg) |
 
 ## 🚀 快速开始 (Getting Started)
 

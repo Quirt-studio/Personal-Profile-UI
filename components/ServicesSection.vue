@@ -59,17 +59,17 @@ const services = [
   {
     title: 'Horizon Scanning and Foresight',
     description: 'Looking ahead and using the power of foresight for future-readiness',
-    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=2070&auto=format&fit=crop' // Meeting/Group
+    image: '/images/preview-1.jpg' // Put your preview image here (e.g., meeting.jpg)
   },
   {
     title: 'Strategic Insight and Innovation',
     description: 'Analyzing data to create a sustainable way forward',
-    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop' // Laptop/Planning
+    image: '/images/preview-2.jpg' // Put your preview image here (e.g., laptop.jpg)
   },
   {
     title: 'Participatory Planning',
     description: 'Collaborating with stakeholders for better impact',
-    image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=2070&auto=format&fit=crop' // Team/Collab
+    image: '/images/preview-3.jpg' // Put your preview image here (e.g., team.jpg)
   }
 ]
 </script>
