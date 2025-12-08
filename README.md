@@ -19,7 +19,7 @@
 
 | Services Preview 1 | Services Preview 2 |
 |:---:|:---:|
-| ![Services 1](/images/preview-1.png) | ![Services 2](/images/preview-2.png) |
+| ![Services 1](public/images/preview-1.png) | ![Services 2](public/images/preview-2.png) |
 
 ## 🚀 快速开始 (Getting Started)
 
