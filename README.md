@@ -17,11 +17,9 @@
 
 ## 📸 预览 (Preview)
 
-*(请将您的项目预览图命名为 preview-1.jpg, preview-2.jpg 等并放入 public/images 目录)*
-
 | Services Preview 1 | Services Preview 2 |
 |:---:|:---:|
-| ![Services 1](/images/preview-1.jpg) | ![Services 2](/images/preview-2.jpg) |
+| ![Services 1](https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=400&auto=format&fit=crop) | ![Services 2](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=400&auto=format&fit=crop) |
 
 ## 🚀 快速开始 (Getting Started)
 
